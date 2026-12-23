@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
-  "tag": "v1.0.14",
-  "apk": "tennis-hawkeye-v1.0.14.apk",
-  "apk_url": "https://github.com/brian9210-sudo/tennis-hawkeye-releases/releases/download/v1.0.14/tennis-hawkeye-v1.0.14.apk",
-  "size": 115660799,
-  "sha256": "0ac71608ea0802826c535ee1b69718663fe509717bc24cf657761e74b38ab886",
-  "published_at": "2026-12-22T21:56:30Z",
-  "html_url": "https://github.com/brian9210-sudo/tennis-hawkeye-releases/releases/tag/v1.0.14",
-  "notes": "테니스 호크아이 v1.0.14 APK"
+  "version": "1.0.15",
+  "tag": "v1.0.15",
+  "apk": "tennis-hawkeye-v1.0.15.apk",
+  "apk_url": "https://github.com/brian9210-sudo/tennis-hawkeye-releases/releases/download/v1.0.15/tennis-hawkeye-v1.0.15.apk",
+  "size": 115667815,
+  "sha256": "f20034f2aa31d1ab3c71949597de43cca235f5c5adcdf1c3a49e9a3d3e0665b9",
+  "published_at": "2026-12-23T14:02:46Z",
+  "html_url": "https://github.com/brian9210-sudo/tennis-hawkeye-releases/releases/tag/v1.0.15",
+  "notes": "테니스 호크아이 v1.0.15 APK"
 }
